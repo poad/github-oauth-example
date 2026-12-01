@@ -25,9 +25,11 @@ minimumReleaseAgeExclude:
   - '@pnpm/exe.netbsd-x64@12.24.0'
   - '@pnpm/exe.win32-arm64@12.24.0'
   - '@pnpm/exe.win32-x64@12.24.0'
+  - cross-spawn@7.1.0
 
 overrides:
   chokidar: '>=5'
+  cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
   glob@>=9.0.0 <=14.0.1: ^14.0.2
   jose: '>=6'
   minimatch@<11.0.1: ^11.0.1
