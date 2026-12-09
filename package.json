@@ -35,10 +35,10 @@
     "@next/eslint-plugin-next": "^16.5.0",
     "@stylistic/eslint-plugin": "^5.10.0",
     "@types/mdx": "^2.0.14",
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-config-next": "^16.5.0",
     "eslint-import-resolver-typescript": "^4.4.5",
     "eslint-plugin-promise": "^7.3.0",
@@ -50,7 +50,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.26.0",
+      "version": "12.28.0",
       "onFail": "download"
     },
     "runtime": {
