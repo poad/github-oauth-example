@@ -24,6 +24,7 @@ minimumReleaseAgeExclude:
   - '@next/swc-win32-x64-msvc@16.5.2'
   - eslint-config-next@16.5.2
   - next@16.5.2
+  - '@next/mdx@16.5.2'
 
 overrides:
   chokidar: '>=5'
